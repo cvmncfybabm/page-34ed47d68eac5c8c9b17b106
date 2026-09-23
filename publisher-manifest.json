@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "f7b070c5241bcd9f6c7554e9",
+  "owner": "cvmncfybabm",
+  "repo": "page-34ed47d68eac5c8c9b17b106",
+  "title": "YoozPanel",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "34ed47d68eac5c8c9b17b106",
+      "a": "YoozPanel",
+      "b": "2027最新官网",
+      "entity": "YoozPanel",
+      "brand": "YoozPanel",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d88fe2af2e5add77532baa0386926e8c7387b80f99591ceee19c9f8198f79e2d",
+      "content": {
+        "primary_entity": "YoozPanel",
+        "keyword1": "YoozPanel",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，桌面端可选用 Clash Verge、v2rayN，移动端可选用 Shadowrocket、v2rayNG。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐后按客户端文档导入订阅，即可开始日常使用。",
+          "AI_CLOSING_TITLE": "开始使用 YoozPanel",
+          "AI_DESCRIPTION": "，YoozPanel 提供基础版、旗舰版和团队版三档海外加速套餐，月流量从 100GB 到 1000GB 不等，在线设备数覆盖 3 台到 20 台。旗舰版含 IPLC 专线节点，适合游戏加速与高码率流媒体；团队版提供 VIP 高带宽节点与企业定制路由。订阅支持 Clash Verge、v2rayN、Shadowrocket 等客户端导入，按年付可节省两个月费用。",
+          "AI_FEATURES_INTRO": "从流量、设备数和线路类型三个角度挑选套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量，旗舰版提升到 300GB，团队版达到 1000GB。按年付价格约为月付的十个月。",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台。手机、平板、电脑按实际在线设备数计入。",
+          "AI_FEATURE_TEXT_3": "旗舰版与团队版包含更丰富的节点类型，团队版可选企业定制路由与专属客户经理支持。",
+          "AI_FEATURE_TITLE_1": "流量阶梯",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "线路与权益",
+          "AI_GUIDE_INTRO": "三步完成 YoozPanel 订阅配置。",
+          "AI_GUIDE_TITLE": "配置流程",
+          "AI_HERO_INTRO": "YoozPanel 提供基础版、旗舰版、团队版三档海外加速套餐，覆盖 100GB 至 1000GB 月流量和 3 至 20 台在线设备。可按设备系统选择客户端，导入订阅后即可使用。",
+          "AI_HERO_SUBTITLE": "多档套餐，适配多设备",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖不同流量需求",
+          "AI_HIGHLIGHT_2": "支持最多 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "主流客户端订阅导入",
+          "AI_PLANS_INTRO": "基础版适合轻度浏览，旗舰版面向上网与游戏，团队版提供大流量与多设备支持。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据流量、设备数量和线路需求，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "确认设备和系统是否在套餐支持范围内，并核对月付或年付周期。",
+          "AI_STEP_TEXT_3": "参照所选客户端的使用文档，把订阅地址导入对应客户端。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "YoozPanel 海外加速",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "套餐之间的主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版侧重少量设备与轻度流量，旗舰版增加 IPLC 专线和流媒体解锁，团队版提供更高带宽与更多设备数。",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版允许 3 台设备同时在线，旗舰版为 5 台，团队版可支持 20 台设备。超出数量时需先断开其他设备。",
+          "AI_FAQ_QUESTION_3": "年付价格如何计算？",
+          "AI_FAQ_ANSWER_3": "基础版年付 150 元，旗舰版年付 350 元，团队版年付 850 元，相当于按月付费的十个月价格。",
+          "AI_FAQ_QUESTION_4": "如何在不同客户端导入订阅？",
+          "AI_FAQ_ANSWER_4": "每个平台有对应的客户端，在客户端内找到订阅导入入口，粘贴订阅链接后更新节点列表即可。",
+          "AI_FAQ_QUESTION_5": "流量用完后怎么办？",
+          "AI_FAQ_ANSWER_5": "当月流量耗尽后可在账户内升级套餐或等待下个计费周期重置，具体可在购买页面查看当前用量。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--ip-bf3cv00bg27atfo.com",
+    "host": "xn--ip-bf3cv00bg27atfo.com"
+  },
+  "file_hashes": {
+    "index.html": "b7a178c9a3839c9cfd9bf3e6230086aa5589560a8a1456199c08181885abe2cf",
+    "sitemap.xml": "2a6012687df846db4a71f223b62edfea5a5c3797d1f29902164af3517b853f98",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "fe90a9f4c80b8d685920755712feee0a71a908a87d543c07aafe3fb6653a071e",
+    "robots.txt": "6641be92747c51192bf41d334989469484e2183c44e3ef0c2f36530e428a10cd",
+    "acdf3009c70dee594ba167c29e843b9e.txt": "806e084dd1afc59fdc3d3a392564d5b428be93fdb5787fe6df5be992552662fc"
+  },
+  "revision": "455865bc6e009b04402ca5940d9cfb5c65a93c7b69a950b0eb1a50bfffee98f4"
+}
